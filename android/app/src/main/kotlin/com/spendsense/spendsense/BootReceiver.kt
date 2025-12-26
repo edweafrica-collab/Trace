@@ -17,7 +17,7 @@ class BootReceiver : BroadcastReceiver() {
     
     override fun onReceive(context: Context, intent: Intent) {
         if (intent.action == Intent.ACTION_BOOT_COMPLETED) {
-            Log.d(TAG, "Device boot completed - SpendSense ready to receive notifications")
+            Log.d(TAG, "Device boot completed - Trace ready to receive notifications")
             
             // NotificationListenerService is managed by the system and should restart automatically
             // when the user has granted notification access permission.

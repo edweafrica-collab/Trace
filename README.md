@@ -1,16 +1,25 @@
-# spendsense
+# Trace
 
-A new Flutter project.
+A Nigerian finance tracker app built with Flutter.
+
+Trace automatically detects and categorizes your banking transactions by listening to bank notifications and SMS, giving you instant insight into your spending habits.
+
+## Features
+
+- 🔔 Automatic transaction detection from bank notifications
+- 📱 SMS sync for historical transaction import
+- 📊 Beautiful spending analytics and charts
+- 🏷️ Smart auto-categorization
+- 🌙 Modern dark theme UI
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Install dependencies: `flutter pub get`
+2. Run the app: `flutter run`
+3. Grant notification access when prompted
 
-A few resources to get you started if this is your first Flutter project:
+## Building
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter build apk --release
+```

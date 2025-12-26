@@ -1,4 +1,4 @@
-/// Transaction model for SpendSense
+/// Transaction model for Trace
 class Transaction {
   final int? id;
   final double amount;

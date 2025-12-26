@@ -40,7 +40,7 @@
         <!-- Notification Listener Service -->
         <service
             android:name=".SpendSensorService"
-            android:label="SpendSense Notification Listener"
+            android:label="Trace Notification Listener"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
             android:exported="false">
             <intent-filter>
